@@ -3,6 +3,14 @@
     <channel>
         <title>RX Replay</title>
         <item>
+            <title>2.5.4</title>
+            <pubDate>Sat, 19 Dec 2026 15:37:34 -0800</pubDate>
+            <sparkle:version>202612191535</sparkle:version>
+            <sparkle:shortVersionString>2.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://darrenboling.github.io/izotope-rx-replay/RX-Replay-2.5.4.zip" length="2308659" type="application/octet-stream" sparkle:edSignature="UJxEtjoKu/DTL4FTKevPlY3YJAWoZ77fccyFuwmJy55UJ+O7chUk/hq/DQaj5KAZAeC1Fu8lZEHZPueLkX2gAw=="/>
+        </item>
+        <item>
             <title>2.5.3</title>
             <pubDate>Sat, 12 Dec 2026 06:21:56 -0800</pubDate>
             <sparkle:version>202612120620</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>2.5.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <enclosure url="https://darrenboling.github.io/izotope-rx-replay/RX-Replay-2.5.2.zip" length="2191555" type="application/octet-stream" sparkle:edSignature="vxWDNm3phJIKpqx/rJhkVvG7umcQXNvCkym6yHKqt2LIQoLGdZdUiTK6N4VgB8umrWiQIp85nHm9qS+ThRv1BQ=="/>
-        </item>
-        <item>
-            <title>2.5.2</title>
-            <pubDate>Wed, 09 Dec 2026 18:01:17 -0800</pubDate>
-            <sparkle:version>202612091759</sparkle:version>
-            <sparkle:shortVersionString>2.5.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://darrenboling.github.io/izotope-rx-replay/RX-Replay-2.5.2.zip" length="2185957" type="application/octet-stream" sparkle:edSignature="8aN65jfA38phh0QcsEF0Xi0cB/0LwVd0PIPsAW1Gc6RYkX/6WdnN2W47HiTU4ihRvzN43TVkkzpq85/3CeaMCA=="/>
         </item>
     </channel>
 </rss>
